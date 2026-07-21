@@ -23,7 +23,7 @@ export default function LoginPage({ onLoginSuccess }: LoginPageProps) {
 
     // Mock minimal delay for premium feel
     setTimeout(() => {
-      if (username === 'midhun' && password === 'midhun123') {
+      if (username === 'midhun' && password === 'midhun215') {
         onLoginSuccess();
       } else {
         setError('Invalid username or password. Please use correct administrator credentials.');
